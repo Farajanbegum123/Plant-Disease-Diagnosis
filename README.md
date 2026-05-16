@@ -100,5 +100,5 @@ Plant_AI_Project/
 ├── static/
 ├── templates/
 ├── uploads/
-└── database/ed for educational and research purposes.
+└── database/
 ````
